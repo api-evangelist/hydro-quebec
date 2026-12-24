@@ -92,7 +92,25 @@ Model Context Protocol servers that expose the API to agents.
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Hydro Quebec Agentic Access](https://apis.io/agentic-access/hydro-quebec/hydro-quebec-agentic-access/)
+- [Hydro-Québec Agentic Access](https://apis.io/agentic-access/hydro-quebec/hydro-quebec-agentic-access/)
+
+#### JSON Schema (7)
+
+The data models the API reads and writes.
+
+- [attachment](https://apis.io/schemas/hydro-quebec/hydro-quebec-attachment/)
+- [dataset](https://apis.io/schemas/hydro-quebec/hydro-quebec-dataset/)
+- [datasets](https://apis.io/schemas/hydro-quebec/hydro-quebec-datasets/)
+- [facet_enumeration](https://apis.io/schemas/hydro-quebec/hydro-quebec-facet-enumeration/)
+- [links](https://apis.io/schemas/hydro-quebec/hydro-quebec-links/)
+- [record](https://apis.io/schemas/hydro-quebec/hydro-quebec-record/)
+- [records](https://apis.io/schemas/hydro-quebec/hydro-quebec-records/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Hydro Quebec Context](https://apis.io/jsonld/hydro-quebec/hydro-quebec-context/)
 
 #### Collections (2)
 
@@ -101,32 +119,41 @@ Postman and Open Collection request collections.
 - [Explore API](https://apis.io/collections/hydro-quebec/open-hydro-quebec-open-data-explore-api-v2-0/)
 - [Explore API](https://apis.io/collections/hydro-quebec/open-hydro-quebec-open-data-explore-api-v2-1/)
 
-#### Overlays (2)
+#### Overlays (5)
 
 OpenAPI overlays, including conversational phrasing for each operation.
 
-- [Hydro Quebec Open Data Explore Api V2 0 Overlay](https://apis.io/overlays/hydro-quebec/hydro-quebec-open-data-explore-api-v2-0-overlay/)
-- [Hydro Quebec Open Data Explore Api V2 1 Overlay](https://apis.io/overlays/hydro-quebec/hydro-quebec-open-data-explore-api-v2-1-overlay/)
+- [Hydro-Québec Catalog Api Phrasing Overlay](https://apis.io/overlays/hydro-quebec/hydro-quebec-catalog-api-phrasing-overlay/)
+- [Hydro-Québec Dataset Api Certification Overlay](https://apis.io/overlays/hydro-quebec/hydro-quebec-dataset-api-certification-overlay/)
+- [Hydro-Québec Dataset Api Phrasing Overlay](https://apis.io/overlays/hydro-quebec/hydro-quebec-dataset-api-phrasing-overlay/)
+- [Hydro-Québec Open Data Explore Api V2 0 Overlay](https://apis.io/overlays/hydro-quebec/hydro-quebec-open-data-explore-api-v2-0-overlay/)
+- [Hydro-Québec Open Data Explore Api V2 1 Overlay](https://apis.io/overlays/hydro-quebec/hydro-quebec-open-data-explore-api-v2-1-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Hydro-Québec API Rules](https://apis.io/rules/hydro-quebec/hydro-quebec-rules/)
 
 #### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Hydro Quebec Authentication](https://apis.io/security/hydro-quebec/hydro-quebec-authentication/)
-- [Hydro Quebec Domain Security](https://apis.io/security/hydro-quebec/hydro-quebec-domain-security/)
-- [Hydro Quebec Vulnerability Disclosure](https://apis.io/security/hydro-quebec/hydro-quebec-vulnerability-disclosure/)
+- [Hydro-Québec Authentication](https://apis.io/security/hydro-quebec/hydro-quebec-authentication/)
+- [Hydro-Québec Domain Security](https://apis.io/security/hydro-quebec/hydro-quebec-domain-security/)
+- [Hydro-Québec Vulnerability Disclosure](https://apis.io/security/hydro-quebec/hydro-quebec-vulnerability-disclosure/)
 
 #### OAuth scopes (1)
 
 The permissions the API asks for.
 
-- [Hydro Quebec Scopes](https://apis.io/scopes/hydro-quebec/hydro-quebec-scopes/)
+- [Hydro-Québec Scopes](https://apis.io/scopes/hydro-quebec/hydro-quebec-scopes/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Hydro Quebec Rate Limits](https://apis.io/rate-limits/hydro-quebec/hydro-quebec-rate-limits/)
+- [Hydro-Québec Rate Limits](https://apis.io/rate-limits/hydro-quebec/hydro-quebec-rate-limits/)
 
 ## Where to find this API
 
@@ -136,27 +163,29 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Documentation](https://www.hydroquebec.com/documents-data/open-data/)
 - [Getting started](https://help.opendatasoft.com/apis/ods-explore-v2/explore_v2.1.html#section/Getting-Started)
 - [API reference](https://donnees.hydroquebec.com/api/v2/console)
+- [Sign up](https://www.hydroquebec.com/residential/energy-wise/register.html)
 - [Support](https://www.hydroquebec.com/sefco2016/en/open-data-contact-us.html)
 - [Blog](https://news.hydroquebec.com/en/)
 - [Security](https://donnees.hydroquebec.com/.well-known/security.txt)
 - [Terms of service](https://www.hydroquebec.com/terms-confidentiality.html)
 - [Privacy policy](https://www.hydroquebec.com/documents-data/act-respecting-access/protection-personal-information/)
+- [GitHub](https://github.com/hydroquebec)
 - [Status](https://status.huwise.com/)
 
 ## API Evangelist rating
 
-**Kin Score 51.8** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 57.0** — strong · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 75.0 |
-| Contract quality | 51.4 |
-| Contract governance | 4.5 |
-| Operational transparency | 65.8 |
+| Contract quality | 63.7 |
+| Contract governance | 18.2 |
+| Operational transparency | 59.5 |
 | Developer ergonomics | 66.1 |
-| Access clarity | 21.1 |
+| Access clarity | 27.7 |
 
-**Agent readiness 44.3** — agent-ready (gated down from agent-native)
+**Agent readiness 49.8** — agent-native
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -166,7 +195,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | verified |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | na |
-| Error Semantics | derived (partial credit) |
+| Error Semantics | verified |
 | OpenAPI Examples | verified |
 | Rate Limit Signal | documented (partial credit) |
 | Event Surface Described | — |
@@ -181,6 +210,11 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | paginated |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | three_quarters (partial credit) |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 45.9** — Energy & Utilities
 
